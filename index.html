@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.1/reset.min.css">
+  <link rel="stylesheet" href="css/dp01.css">
+  <title>01</title>
+</head>
+<body>
+
+  <div class="header-container">
+    <div class="datetime-box">
+      <p id="date-display" class="display-text"></p>
+      <p id="time-display" class="display-text time-margin"></p>
+    </div>
+
+    <div>
+      <h1 class="logo-title">
+        카메라 사세요..
+      </h1>
+    </div>
+
+    <div class="spacer"></div>
+  </div>
+
+  <div class="content-wrapper">
+  </div>
+
+  <script>
+    function updateTime() {
+      const now = new Date();
+
+      document.getElementById('date-display').textContent = now.toLocaleDateString('ko-KR', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+      });
+
+      document.getElementById('time-display').textContent = now.toLocaleTimeString('ko-KR');
+    }
+
+    updateTime();
+    setInterval(updateTime, 1000);
+  </script>
+
+  <main>
+    <div class="container">
+      <div class="o01">
+        <a href="box/h01.html">
+          <img src="image/h.png" alt="" class="hh">
+        </a>
+      </div>
+
+      <div class="o02">
+        <a href="box/k02.html">
+          <img src="image/k.png" alt="" class="kk">
+        </a>
+      </div>
+
+      <div class="o03">
+        <a href="box/d03.html">
+          <img src="image/d.png" alt="" class="dd">
+        </a>
+      </div>
+
+      <div class="o04">
+        <a href="box/g04.html">
+          <img src="image/g.png" alt="" class="gg">
+        </a>
+      </div>
+    </div>
+        
+    
+</main>
+
+
+<div class="manual-area" onmouseenter="showGuideBubble()" onmouseleave="hideManualDelay()">
+<button class="manual-button" onclick="toggleGuideBoxes()">
+  <h1>설명서</h1>
+</button>
+
+<div class="guide-boxes" id="guideBoxes">
+  <div class="guide-box">
+    <h1>혜원</h1>
+    <p>사진 아카이빙</p>
+  </div>
+
+  <div class="guide-box">
+    <h1>규림</h1>
+    <p>인사이드아웃 속으로..</p>
+  </div>
+
+  <div class="guide-box">
+    <h1>연정</h1>
+    <p>
+      ...............
+    </p>
+  </div>
+
+  <div class="guide-box">
+    <h1>고운</h1>
+    <p>
+      ...............
+    </p>
+  </div>
+</div>
+
+<script>
+  function toggleGuideBoxes() {
+    document.getElementById('guideBoxes').classList.toggle('show');
+  }
+</script>
+
+</body>
+</html>
+
+
+ <footer>
+      <div class="logo">
+          <p>©2026 디지털프로그래밍 1조</p>
+        </div>
+
+        <div class="footer">
+          <p>
+            디지털프로그래밍 | 장혜원 강규림 김고운 도연정 | copyright(c) 2018. Kaywon University of Art & Design | E-mail kaywon@kaywon.ac.kr | 계원예술대학교 정보관 7층 | 대표전화 1899-5823 
+          </p>
+        </div>
+      </div>
+    </footer>
+
+
+</body>
+</html>
